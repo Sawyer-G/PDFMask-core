@@ -1,0 +1,356 @@
+{
+  "common": {
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "edit": "编辑",
+    "confirm": "确认",
+    "close": "关闭",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "back": "返回"
+  },
+  "navigation": {
+    "features": "产品特色",
+    "pricing": "定价",
+    "about": "关于我们",
+    "login": "登录",
+    "logout": "退出登录",
+    "settings": "设置",
+    "history": "处理历史",
+    "workspace": "工作区",
+    "account": "账户"
+  },
+  "header": {
+    "themeToggle": "主题切换",
+    "switchTo": "切换到 {region} 站点",
+    "userMenu": "用户菜单"
+  },
+  "footer": {
+    "copyright": "© 2025 PDFMask. All rights reserved.",
+    "icp": "沪ICP备2025122693号"
+  },
+  "home": {
+    "hero": {
+      "title1": "PDF 文档智能脱敏",
+      "title2": "保护隐私",
+      "title3": "安全无忧",
+      "description": "依托大语言模型，智能精准隐匿文档中的敏感信息，助您即刻无忧分享。",
+      "cta": "立即编辑您的 PDF 或图片!"
+    },
+    "dataBoard": {
+      "title": "我们的\"实时数据看板\"",
+      "filesProcessed": {
+        "label": "全球用户已累计安全处理",
+        "suffix": "份文件"
+      },
+      "sensitiveInfo": {
+        "label": "已为您精准识别并保护",
+        "suffix": "条敏感信息"
+      }
+    },
+    "features": {
+      "title": "我们的四大核心特色",
+      "subtitle": "从安全到智能，我们为每个细节负责",
+      "flattening": {
+        "title": "文档扁平化",
+        "description": "对文档内容进行不可逆的扁平化处理，确保处理后文件无法被破解或恢复原始内容。"
+      },
+      "aiRecognition": {
+        "title": "AI智能识别",
+        "description": "内置先进的实体识别模型（NER），精准识别姓名、地址、身份证号等敏感信息。"
+      },
+      "report": {
+        "title": "一键报告生成",
+        "description": "自动生成脱敏报告和审计记录，让合规过程清晰透明、可追溯。"
+      },
+      "customRules": {
+        "title": "自定义规则灵活可控",
+        "description": "支持正则表达式与关键词组合，适配企业自定义策略，轻松管理不同场景需求。"
+      }
+    },
+    "cta": {
+      "title": "立即体验安全高效的 PDF 脱敏工具",
+      "description": "无需上传，即可完成 AI 智能识别与隐私保护。",
+      "button": "免费开始使用",
+      "trustedBy": "已被 100+ 团队信赖使用"
+    },
+    "testimonials": {
+      "title": "用户评价",
+      "testimonial1": {
+        "quote": "我们每天使用这款工具批量处理文件，效率提升了 5 倍。",
+        "author": "李娜",
+        "title": "法务经理，数字科技公司"
+      },
+      "testimonial2": {
+        "quote": "敏感信息识别的准确率令人惊讶，彻底解决了我们在客户合同上的隐私合规问题。",
+        "author": "王强",
+        "title": "合规负责人，SaaS 企业"
+      },
+      "testimonial3": {
+        "quote": "部署简单、无需上传，让我们在本地即可完成整个脱敏流程，政府客户非常认可。",
+        "author": "陈晨",
+        "title": "解决方案架构师，咨询机构"
+      },
+      "viewTestimonial": "查看第 {index} 条评价"
+    }
+  },
+  "settings": {
+    "title": "设置",
+    "personalInfo": {
+      "title": "个人信息",
+      "username": "用户名",
+      "email": "邮箱",
+      "changePassword": "更改密码",
+      "lastModified": "上次修改：{date}",
+      "modify": "修改",
+      "twoFactorAuth": "启用两步验证",
+      "twoFactorAuthDesc": "增强账户安全性"
+    },
+    "notifications": {
+      "title": "通知设置",
+      "completion": "脱敏完成通知",
+      "completionDesc": "文档处理完成后通知",
+      "progress": "进度通知",
+      "progressDesc": "处理进度实时提醒",
+      "report": "报告生成提醒",
+      "reportDesc": "脱敏报告生成后通知"
+    },
+    "privacy": {
+      "title": "隐私与安全",
+      "storageLocation": "数据存储位置",
+      "local": "本地存储",
+      "cloud": "云端存储",
+      "autoDelete": "自动删除",
+      "autoDeleteDesc": "30天后自动删除处理记录",
+      "viewPrivacyPolicy": "查看隐私政策"
+    },
+    "appearance": {
+      "title": "外观与语言",
+      "language": "语言",
+      "themeComingSoon": "主题切换功能即将推出，敬请期待！"
+    },
+    "saveButton": "保存设置",
+    "saveSuccess": "设置已保存",
+    "saveError": "保存失败，请重试"
+  },
+  "language": {
+    "zh-CN": "简体中文",
+    "en-US": "English"
+  },
+  "account": {
+    "title": "账户",
+    "name": "姓名",
+    "email": "邮箱",
+    "subscription": {
+      "title": "订阅",
+      "status": "状态",
+      "nextBillingDate": "下次账单日期",
+      "plan": "计划",
+      "pagesRedacted": "已处理页面",
+      "manageSubscription": "管理订阅",
+      "viewPlans": "查看计划"
+    }
+  },
+  "pricing": {
+    "hero": {
+      "title": "灵活定价 适合每一个你",
+      "description": "个人、团队与企业，都能找到合适方案。"
+    },
+    "plans": {
+      "free": {
+        "name": "个人版",
+        "price": "免费",
+        "feature1": "本地文件处理",
+        "feature2": "正则脱敏",
+        "feature3": "每日 3 个文件",
+        "button": "功能开发中"
+      },
+      "professional": {
+        "name": "专业版",
+        "price": "开发中",
+        "badge": "推荐",
+        "feature1": "无限文件",
+        "feature2": "AI智能识别",
+        "feature3": "自动报告导出",
+        "feature4": "自定义规则",
+        "button": "功能开发中"
+      },
+      "enterprise": {
+        "name": "企业版",
+        "price": "联系我们",
+        "feature1": "私有部署",
+        "feature2": "定制模型与API",
+        "feature3": "专属支持服务",
+        "button": "功能开发中"
+      }
+    },
+    "faq": {
+      "title": "常见问题",
+      "q1": {
+        "question": "我的数据会上传吗？",
+        "answer": "不会，所有处理均在本地完成。您的文件永远不会离开您的设备。"
+      },
+      "q2": {
+        "question": "支持哪些文件格式？",
+        "answer": "目前支持 PDF 和常见图片格式（JPG、PNG）。更多格式正在开发中。"
+      },
+      "q3": {
+        "question": "可以取消订阅吗？",
+        "answer": "可以，您可以随时取消订阅，不会产生额外费用。"
+      },
+      "q4": {
+        "question": "企业版有什么优势？",
+        "answer": "企业版提供私有部署、定制化模型训练、API接口以及专属技术支持，适合有特殊需求的大型组织。"
+      }
+    },
+    "cta": {
+      "title": "准备好提升安全与效率了吗？",
+      "button": "免费开始使用"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "我们相信 隐私保护不该是技术壁垒",
+      "description": "PDFMask由一群热爱AI与安全的开发者共同打造。"
+    },
+    "mission": {
+      "title": "我们的使命",
+      "description": "让每一个人都能轻松处理文档中的敏感信息，确保数据安全与合规。"
+    },
+    "vision": {
+      "title": "我们的愿景",
+      "description": "让AI成为安全的助力，而非风险。"
+    },
+    "team": {
+      "title": "我们的团队",
+      "founder": "项目发起人",
+      "frontend": "前端工程师",
+      "ops": "运维工程师"
+    },
+    "contact": {
+      "title": "联系我们",
+      "description": "合作、咨询、媒体联络："
+    }
+  },
+  "plans": {
+    "title": "计划和功能",
+    "subtitle": "被全球最具创新力的团队使用",
+    "getStarted": "开始使用",
+    "perMonth": "/月",
+    "pagesPerBillingCycle": "每个计费周期 {limit} 页"
+  },
+  "features": {
+    "hero": {
+      "title": "让每一次文档处理，都安全、智能、可控",
+      "description": "我们用技术守护隐私，用AI提升效率。"
+    },
+    "localFirst": {
+      "title": "本地优先，隐私安全",
+      "description1": "所有处理均在本地完成，无需上传。",
+      "description2": "提供浏览器沙盒隔离与加密缓存。"
+    },
+    "aiRecognition": {
+      "title": "AI 智能识别",
+      "description1": "采用NER与OCR结合的混合模型。",
+      "description2": "自动标注关键信息并可手动微调。"
+    },
+    "customRules": {
+      "title": "自定义脱敏规则",
+      "description1": "支持正则表达式与关键词策略。",
+      "description2": "企业可导入脱敏模板与内部规范。"
+    },
+    "report": {
+      "title": "专业报告导出",
+      "description": "一键生成脱敏报告，包含操作日志与识别摘要。"
+    },
+    "technical": {
+      "localModel": {
+        "title": "本地模型推理",
+        "description": "无需云端，保护隐私"
+      },
+      "zeroCloud": {
+        "title": "零云端传输",
+        "description": "数据不离开设备"
+      },
+      "aesEncryption": {
+        "title": "AES加密缓存",
+        "description": "安全存储临时数据"
+      }
+    },
+    "cta": {
+      "title": "立即体验 AI 脱敏的安全力量",
+      "button": "免费开始使用"
+    }
+  },
+  "auth": {
+    "signIn": {
+      "title": "欢迎回来",
+      "email": "邮箱",
+      "password": "密码",
+      "emailPlaceholder": "your@example.com",
+      "passwordPlaceholder": "••••••",
+      "showPassword": "显示密码",
+      "hidePassword": "隐藏密码",
+      "button": "登录",
+      "buttonLoading": "登录中...",
+      "noAccount": "还没有账号？",
+      "signUp": "注册",
+      "agreement": "登录即表示您已阅读并同意",
+      "userAgreement": "用户协议",
+      "errors": {
+        "invalidInput": "输入内容不合法",
+        "loginFailed": "登录失败，请重试",
+        "emailNotConfirmed": "邮箱尚未验证，请查收邮件并点击验证链接。如未收到邮件，请检查垃圾邮件箱。",
+        "invalidCredentials": "邮箱或密码错误"
+      },
+      "validation": {
+        "emailInvalid": "邮箱格式不正确",
+        "emailTooLong": "邮箱长度过长",
+        "passwordMinLength": "密码长度至少8位",
+        "passwordMaxLength": "密码长度过长",
+        "passwordRequirement": "密码需包含字母和数字"
+      }
+    },
+    "signUp": {
+      "title": "创建账号",
+      "name": "昵称",
+      "namePlaceholder": "用来展示在个人中心",
+      "email": "邮箱",
+      "emailPlaceholder": "your@example.com",
+      "password": "密码",
+      "passwordPlaceholder": "至少8位，包含字母和数字",
+      "confirmPassword": "确认密码",
+      "confirmPasswordPlaceholder": "再次输入密码",
+      "showPassword": "显示密码",
+      "hidePassword": "隐藏密码",
+      "showConfirmPassword": "显示确认密码",
+      "hideConfirmPassword": "隐藏确认密码",
+      "agreement": "我已阅读并同意",
+      "userAgreement": "用户协议",
+      "button": "注册并登录",
+      "buttonLoading": "注册中...",
+      "hasAccount": "已有账号？",
+      "signIn": "登录",
+      "success": "注册成功，请前往邮箱完成验证后再登录。",
+      "errors": {
+        "invalidInput": "输入内容不合法",
+        "signUpFailed": "注册失败，请重试",
+        "agreementRequired": "请阅读并同意用户协议"
+      },
+      "validation": {
+        "nameMinLength": "昵称至少需要 {min} 个字符",
+        "nameMaxLength": "昵称最多 {max} 个字符",
+        "nameInvalid": "昵称只允许中英文、数字、空格以及常见符号 - _ · .",
+        "emailInvalid": "邮箱格式不正确",
+        "emailTooLong": "邮箱长度过长",
+        "passwordMinLength": "密码长度至少 {min} 位",
+        "passwordMaxLength": "密码长度过长",
+        "passwordRequirement": "密码需包含字母和数字",
+        "passwordMismatch": "两次密码输入不一致"
+      }
+    }
+  }
+}
+

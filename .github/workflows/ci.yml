@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 8.15.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build shared types
+        run: pnpm --filter @pdfredact/shared-types build
+
+      - name: Build web app
+        run: pnpm build --filter=web-app
+        env:
+          COMMERCIAL_MODULE_ENABLED: "false"
+          USE_MOCK_LLM: "true"
+          NEXT_PUBLIC_SUPABASE_URL: http://localhost:54321
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: placeholder-anon-key
+          SUPABASE_SERVICE_ROLE_KEY: placeholder-service-role-key
+          OPENAI_API_KEY: sk-placeholder
+          GOOGLE_APPLICATION_CREDENTIALS: ./dummy.json
+          GOOGLE_PROJECT_ID: ci
+          GOOGLE_PRIVATE_KEY_ID: ci
+          GOOGLE_PRIVATE_KEY: "-----BEGIN PRIVATE KEY-----\nCI\n-----END PRIVATE KEY-----\n"
+          GOOGLE_CLIENT_EMAIL: ci@ci.iam.gserviceaccount.com
+          GOOGLE_CLIENT_ID: "0"
+          GOOGLE_CLIENT_X509_CERT_URL: https://example.com
+          GOOGLE_STORAGE_BUCKET_NAME: ci-bucket
